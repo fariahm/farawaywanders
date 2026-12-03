@@ -1,1 +1,4 @@
-
+baseURL: "https://farawaywanders.github.io/"
+languageCode: en-us
+title: My Hugo Website
+theme: hugo-bearblog
